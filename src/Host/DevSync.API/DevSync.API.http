@@ -1,0 +1,6 @@
+@DevSync.API_HostAddress = http://localhost:5105
+
+GET {{DevSync.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

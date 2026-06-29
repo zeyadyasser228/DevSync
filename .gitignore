@@ -1,0 +1,27 @@
+## Ignore Visual Studio Temporary Files, Builds, and Metadata
+.vs/
+.vscode/
+bin/
+obj/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Ignore OS-generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## Test results
+TestResults/
+*.trx
+*.xml
+
+## NuGet Packages
+*.nupkg
+packages/
+
+## Rider / JetBrains
+.idea/
+*.sln.iml

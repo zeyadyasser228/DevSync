@@ -1,0 +1,22 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Host/">
+    <Project Path="src/Host/DevSync.API/DevSync.API.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/">
+    <Project Path="src/Modules/DevSync.Modules.Identity/DevSync.Modules.Identity.csproj" />
+    <Project Path="src/Modules/DevSync.Modules.Members/DevSync.Modules.Members.csproj" />
+    <Project Path="src/Modules/DevSync.Modules.Organizations/DevSync.Modules.Organizations.csproj" />
+    <Project Path="src/Modules/DevSync.Modules.Teams/DevSync.Modules.Teams.csproj" />
+  </Folder>
+  <Folder Name="/src/Shared/">
+    <Project Path="src/Shared/DevSync.Shared.Infrastructure/DevSync.Shared.Infrastructure.csproj" />
+    <Project Path="src/Shared/DevSync.Shared.Kernel/DevSync.Shared.Kernel.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DevSync.Modules.Identity.UnitTests/DevSync.Modules.Identity.UnitTests.csproj" />
+    <Project Path="tests/DevSync.Modules.Members.UnitTests/DevSync.Modules.Members.UnitTests.csproj" />
+    <Project Path="tests/DevSync.Modules.Organizations.UnitTests/DevSync.Modules.Organizations.UnitTests.csproj" />
+    <Project Path="tests/DevSync.Modules.Teams.UnitTests/DevSync.Modules.Teams.UnitTests.csproj" />
+  </Folder>
+</Solution>
